@@ -1,26 +1,26 @@
 {
   "username": "MobinPourvali",
-  "generated_at": "2026-12-02T02:57:00+00:00",
+  "generated_at": "2026-12-03T07:44:52+00:00",
   "source": "https://github.com/users/MobinPourvali/contributions",
   "range": {
     "from": "2025-11-30",
-    "to": "2026-12-02"
+    "to": "2026-12-03"
   },
   "stats": {
-    "total": 134,
-    "days_tracked": 368,
-    "active_days": 107,
+    "total": 135,
+    "days_tracked": 369,
+    "active_days": 108,
     "max_level": 4,
     "best_day": {
       "date": "2026-08-18",
       "count": 21
     },
-    "avg_per_day": 0.36,
+    "avg_per_day": 0.37,
     "avg_per_active_day": 1.25,
     "current_streak": {
-      "length": 0,
-      "start": null,
-      "end": null
+      "length": 1,
+      "start": "2026-12-02",
+      "end": "2026-12-02"
     },
     "longest_streak": {
       "length": 106,
@@ -41,12 +41,12 @@
       "2026-09": 30,
       "2026-10": 31,
       "2026-11": 30,
-      "2026-12": 0
+      "2026-12": 1
     },
     "weekday": {
       "Mon": 21,
       "Tue": 35,
-      "Wed": 15,
+      "Wed": 16,
       "Thu": 17,
       "Fri": 16,
       "Sat": 15,
@@ -1891,6 +1891,11 @@
     },
     {
       "date": "2026-12-02",
+      "count": 1,
+      "level": 2
+    },
+    {
+      "date": "2026-12-03",
       "count": 0,
       "level": 0
     }
